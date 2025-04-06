@@ -112,7 +112,7 @@ Sends the output of one tank into the input of the other.
 ### Tank _ to _ Level
 The level at which the output of one tanks is sent to the other if sending is enabled.
 
-## Tank _ to _ Delay
+### Tank _ to _ Delay
 Adds a delay to the send.
 
 ### Tank _ to _ Low Damp

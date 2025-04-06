@@ -7,6 +7,16 @@ These options are not intended for regular use — they exist to give users full
 
 ---
 
+# 🐞 Reporting Issues
+
+If you encounter any **bugs**, **crashes**, or have **trouble installing or using Plateau 2**, please report them on the GitHub issue tracker:
+
+👉 [https://github.com/rubyswolf/iPlateau/issues](https://github.com/rubyswolf/iPlateau/issues)
+
+Providing detailed information such as your operating system, plugin host, and steps to reproduce the issue will help fix it faster. Thanks for your support!
+
+---
+
 # 🛢️ Tanks
 
 Plateau 2 features **two reverb instances**, called **tanks**. Each tank has its own set of controls. Use the **Tank Selector** at the top of the interface to switch between them.

@@ -1,122 +1,138 @@
-# DANGER
-Some settings can cause horrible ear blasting feedback so they're locked behind "Enable Dangerous Settings" on the extras page.
-These settings really shouldn't be used but are avalible for the sake of giving users full control.
-Do not enable dangerous settings without a limiter or a very low system volume unless you want hearing loss.
+# ⚠️ DANGER
 
-# Tanks
-Plateau 2 comes with two reverb instances called tanks, both tanks have their own settings and you select which one you are controlling by using the tank selector at the top.
-Tanks have a left and right chamber which feed into each other.
+Some settings in Plateau 2 can cause **extremely loud feedback**, potentially damaging your hearing or equipment. These are hidden behind **"Enable Dangerous Settings"** on the **Extras** page.
 
-# Settings
+These options are not intended for regular use — they exist to give users full control.  
+**Do not enable Dangerous Settings unless you have a limiter active or your system volume set extremely low. You have been warned.**
+
+---
+
+# 🛢️ Tanks
+
+Plateau 2 features **two reverb instances**, called **tanks**. Each tank has its own set of controls. Use the **Tank Selector** at the top of the interface to switch between them.
+
+Each tank contains a **left and right chamber** that feed into one another, creating complex spatial interactions.
+
+---
+
+# ⚙️ Settings
 
 ## Main Page
 
-### Dry
-Controls how much of the original unreverberated signal gets outputted.
+### Dry  
+Controls how much of the **original signal** is mixed into the output.
 
-### Global Freeze
-Freezes both tanks at once, has a ring and arrow pointing towards the local freeze.
+### Wet  
+Controls the **output level** of the tank.
 
-### Global Clear
-Clears both tanks at once, has a ring and arrow pointing towards the local clear.
+### Enable  
+Turns **processing on or off** for the selected tank.
 
-### Enable
-Enables the proccessing of the tank.
+### Freeze  
+Freezes the tank, making the reverb **ring out forever**.
 
-### Wet
-The output level of the tank.
+### Clear  
+**Resets** the tank, clearing any current reverb content.
 
-### Input Low Damp
-The cuttoff for the highpass filter on the tank input, sending bypasses this.
+### Global Freeze  
+Freezes **both tanks** at once. Represented by a ring and arrow pointing to the local freeze.
 
-### Input High Damp
-The cuttoff for the lowpass filter on the tank input, sending bypasses this.
+### Global Clear  
+Clears **both tanks** at once. Represented by a ring and arrow pointing to the local clear.
 
-### Size
-The length of the internal delays making the reverb sound bigger.
+### Input Low Damp  
+The **high-pass filter cutoff** applied to the tank input.  
+*Does not apply to send signals.*
 
-### Diffusion
-The strength of the all-pass filters in the tank which smear out the sound making the reverb more natural.
+### Input High Damp  
+The **low-pass filter cutoff** applied to the tank input.  
+*Does not apply to send signals.*
 
-### Decay
-How long the reverb tail carries on for.
+### Size  
+Controls the **delay lengths** within the tank. Larger sizes produce **longer, more spacious reverbs**.
 
-### Reverb Low Damp
-The cuttoff for the highpass filter inside the tank, decreases the decay of low frequencies.
+### Diffusion  
+Controls the strength of **all-pass filters** that smear reflections for a smoother, more natural reverb.
 
-### Reverb High Damp
-The cuttoff for the lowpass filter inside the tank, decreases the decay of high frequencies.
+### Decay  
+Determines how long the **reverb tail** lasts.
 
-### Modulation
-The modulation varies the size and creates a vibrato effect that increases and decreases the pitch.
-Speed: The speed of the modulation.
-Depth: The strength of the modulation.
-Shape: The shape of the modulation waveform, 0 for saw down, 0.5 for triangle and 1 for saw up.
-Variance: The difference in modulation speed between the left and right chambers of the tank, adds stereo width.
+### Reverb Low Damp  
+Applies a **high-pass filter inside the tank**, reducing low-frequency decay.
 
-### Freeze
-Makes the reverb of a tank go on forever.
+### Reverb High Damp  
+Applies a **low-pass filter inside the tank**, reducing high-frequency decay.
 
-### Clear
-Resets a tank.
+### Modulation  
+Adds **vibrato** to the tank by modulating its internal delay times.
 
-### Tuned Mode
-Rescales size, allowing you to set the size to very small values which creates tuned resonance that sounds like a tube.
+- **Speed** – Rate of modulation.  
+- **Depth** – Intensity of the modulation.  
+- **Shape** – Waveform of the modulation:  
+  - `0` = sawtooth down  
+  - `0.5` = triangle  
+  - `1` = sawtooth up  
+- **Variance** – Offsets modulation speed between left and right chambers to add **stereo width**.
 
-### Diffuse Input
-Enables all-pass filters that add diffusion before the sound enters the tank.
+### Tuned Mode  
+Alters how the **Size** parameter works, allowing **extremely short delays**. This creates **pitched resonances**, similar to a resonant tube.
 
+### Diffuse Input  
+Adds **all-pass filters before the input** enters the tank, increasing diffusion.
 
-***
+---
 
+## 🔧 Extras Page
 
-## Extras Page
+### Pre Delay  
+Applies a **delay before the tank** processes the input.  
+*Send bypasses this.*
 
-### Pre Delay
-Adds an additional delay to the input before it reaches the tank, send bypasses this.
+### Nested Diffusion  
+Replaces standard diffusion with **nested all-pass filters** for more intense smearing.
 
-### Nested Diffusion
-Replaces the all-pass filters in the tank with nested versions which have stronger diffusion.
+### Diffusion Decay  
+Controls the **decay time** of nested diffusion. Has no effect unless **Nested Diffusion** is enabled.
 
-### Diffusion Decay
-The decay parameter of the nested all-pass filters, does nothing if nested diffusion is disabled.
+### Tank Variance  
+Offsets the delay times between the left and right chambers for **stereo widening**.
 
-### Tank Variance
-The difference in the delays between the left chamber and the right chamber, adds stereo width.
+### Modulation Variance  
+Offsets the modulation speed between the left and right chambers for **additional stereo width**.
 
-### Soft Clip
-Soft clips the output of the tank.
+### Soft Clip  
+Applies **soft clipping** to the tank output to prevent harsh peaks.
 
-### Modulation Variance
-The difference in modulation speed between the left and right chambers of the tank, adds stereo width.
+---
 
-***
+## 🔀 Routing Page
 
-## Routing Page
+### Input  
+Controls the **level of the input signal** to the tank.  
+*Send bypasses this.*
 
-### Input
-The level of the input to the tank, send bypasses this.
+### Stereo Source  
+Chooses which **stereo channel(s)** the input comes from — like pan, but for incoming signals.
 
-### Stereo Source
-The stereo channel that the input comes from, like pan but for the input.
+### Stereo Width  
+Adjusts the **width of the tank’s output**:  
+- `0%` = mono  
+- `100%` = full stereo
 
-### Stereo Width
-The stereo width of the tank output, 0% for mono, 100% for normal.
+### Pan  
+Controls the **panning** of the tank’s output.
 
-### Pan
-The stereo pan of the tank output.
+### Send Tank _ to _  
+Routes the output of one tank **into the input of another**.
 
-### Send tank _ to _
-Sends the output of one tank into the input of the other.
+### Tank _ to _ Level  
+Sets the **volume** of the send between tanks (if enabled).
 
-### Tank _ to _ Level
-The level at which the output of one tanks is sent to the other if sending is enabled.
+### Tank _ to _ Delay  
+Adds a **delay to the send** between tanks.
 
-### Tank _ to _ Delay
-Adds a delay to the send.
+### Tank _ to _ Low Damp  
+Applies a **high-pass filter** to the send.
 
-### Tank _ to _ Low Damp
-The cuttoff for the highpass filter for the send.
-
-### Tank _ to _ High Damp
-The cuttoff for the lowpass filter for the send.
+### Tank _ to _ High Damp  
+Applies a **low-pass filter** to the send.

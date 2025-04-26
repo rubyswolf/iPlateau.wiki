@@ -17,6 +17,12 @@ Providing detailed information such as your operating system, plugin host, and s
 
 ---
 
+# 📷 Video Manual
+
+If you'd rather watch a 15 minute video where I explain every feature in depth with live audio demos then there's [a video here for you](https://youtu.be/qSe2ysZko5g?si=6qAXIPNgRHSfx0ke)
+
+---
+
 # 🛢️ Tanks
 
 Plateau 2 features **two reverb instances**, called **tanks**. Each tank has its own set of controls. Use the **Tank Selector** at the top of the interface to switch between them.
